@@ -1,0 +1,30 @@
+body {
+  font-family: sans-serif;
+  max-width: 32rem;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+ul {
+  padding: 0;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin: 0.5rem 0;
+  overflow-wrap: anywhere;
+}
+
+nav {
+  margin: 1rem 0;
+}
+
+[aria-pressed="true"] {
+  font-weight: bold;
+}
+
+.done {
+  text-decoration: line-through;
+}
